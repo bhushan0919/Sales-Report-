@@ -1,0 +1,23 @@
+21/01/2025
+
+	Introduction to power bi
+	Installation 
+
+22/01/2025
+
+	Transform data and few more examples.
+
+23/01/2025
+
+	DAX-
+	    Data Analysis Expressions(DAX) is a formula language in power bi used for creating Calculated Columns and Measures.
+	    Building complex Business Calculations.
+
+	DAX Functions- 	
+	    Aggregrate Functions-(Sum,Average,Count,Min)
+	    Logical Functions-(If)
+	    Date Functions-(Today,year,datediff())
+	    Text Functions-(Concatenate,left,search)
+	    Time Intelligence Function(Totalytd,sameperiodlastyear)
+
+	    
